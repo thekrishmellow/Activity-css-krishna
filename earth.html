@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            height:600px;
+            width:600px;
+            background-color: black;
+            margin:auto;
+            position:relative;
+            border-radius: 20%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        button{
+            height:100px;
+            width: 100px;
+            background-color: blue;
+            padding: 10px;
+            border: none;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: inset 0 0 10px white;
+        }
+        .circle{
+            height:30px;
+            width:30px;
+            background-color: whitesmoke;
+            border-radius: 50%;
+            position:absolute;
+            box-shadow: honeydew 0 0 10px;
+            transition: infinite;
+                top: 47%;;
+
+            transform-origin: 150px; 
+        animation: orbit 5s linear infinite;
+        }
+        /* @keyframes orbit {
+            0%{
+                transform:rotate(0deg);
+                translate: 150px;
+            }
+            25{
+                transform: rotate(90deg);
+                translate: 150px;
+            }
+            50%{
+                transform: rotate(1800deg);
+                translate: 150px;
+            }
+            75%{
+                transform: rotate(270deg);
+                translate: 150px;
+            }
+            100%{
+                transform: rotate(360deg);
+                translate: 150px;
+            }
+        } */
+        @keyframes orbit {
+            from {
+                transform: rotate(0deg) translateX(150px) rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg) translateX(150px) rotate(-360deg);
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+    <button></button>
+    <div class="circle"></div>
+    </div>
+</body>
+</html>

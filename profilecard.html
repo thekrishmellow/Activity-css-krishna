@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+    * {
+        
+        margin: 5px;
+    }
+        .screen {
+            display: flex;
+            background-color: aliceblue;
+           
+            height:100vh ;
+            width: 100vw;
+            
+            justify-content: center;
+            align-items: center;
+            flex-direction: row;
+            
+        }
+        .container {
+             height: 700px;
+             width: 700px;
+            background-color: white;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+           }
+        button {
+            background-color: rgb(255, 0, 0);
+            color:azure;
+
+        }
+        .image img {
+            height: 250px;
+            width: 250px;
+            border-radius: 10%;
+        }
+        @media (max-width: 640px){
+            .container {
+                flex-wrap: wrap;
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="screen">
+    <div class="container">
+        <div class="image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqafzhnwwYzuOTjTlaYMeQ7hxQLy_Wq8dnQg&s"/>
+            <h1>KRISHNA BHATIA</h1>
+        </div>
+        <div class="info">
+            <h2>Web developer </h2>
+            <h2>Loves crazy work</h2>
+            <h2>Lassi</h2>
+            <div class="contact">
+                <button> Contact</button>
+                <button> Portfolio</button>
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+</html>
